@@ -26,7 +26,13 @@ export default tseslint.config(
         'error',
         { argsIgnorePattern: '^_', varsIgnorePattern: '^_' },
       ],
-      'no-console': ['warn', { allow: ['warn', 'error', 'log'] }],
+      'no-console': ['error', { allow: ['warn', 'error'] }],
+    },
+  },
+  {
+    files: ['server.ts', 'src/testing/runTestsCli.ts'],
+    rules: {
+      'no-console': ['error', { allow: ['log', 'warn', 'error'] }],
     },
   }
 );
