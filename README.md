@@ -4,7 +4,7 @@ BreatheWise AI is a web app for checking real-time urban air quality across Indi
 
 I built it around a deterministic air-quality rules engine first so the app works immediately even offline, with optional server-side Gemini AI enhancements when an API key is configured.
 
-**Live Demo:** https://ais-pre-6eou7ndjntal55gq2voeta-554095704087.asia-southeast1.run.app
+
 
 ## What it does
 
